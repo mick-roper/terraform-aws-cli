@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        tfVersion: ['1.15.8']
+        tfVersion: ['1.17.2']
     env:
       IMAGE_NAME: devanarchy/terraform-aws-cli:tf-${{ matrix.tfVersion }}
     steps:
